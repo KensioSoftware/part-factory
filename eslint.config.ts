@@ -128,6 +128,7 @@ export default defineConfig(
     rules: {
       "unicorn/better-regex": "warn",
       "unicorn/prevent-abbreviations": "off",
+      "unicorn/no-asterisk-prefix-in-documentation-comments": "off", // doc comments use the standard ` * ` prefix
     },
   },
 
