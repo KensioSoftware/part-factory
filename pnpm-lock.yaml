@@ -15,8 +15,8 @@ importers:
         specifier: ^1.33.0
         version: 1.40.2
       '@types/eslint-plugin-security':
-        specifier: ^3.0.1
-        version: 3.0.1
+        specifier: ^4.2.1
+        version: 4.2.1
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.12
@@ -517,11 +517,9 @@ packages:
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
 
-  '@types/eslint-plugin-security@3.0.1':
-    resolution: {integrity: sha512-z+v78aGgONHyq7mMaXgzG+10HonH0HBubSLDbTXdNGyCLtM3c29MdDc9hQzHO9pDan4WYHWdULVOJyzszqDuqg==}
-
-  '@types/eslint@9.6.1':
-    resolution: {integrity: sha512-FXx2pKgId/WyYo2jXw63kk7/+TY7u7AziEJxJAnSFzHlqTAS3Ync6SvgYAN/k4/PQpnnVuzoMuVnByKK2qp0ag==}
+  '@types/eslint-plugin-security@4.2.1':
+    resolution: {integrity: sha512-4gbBAXwnF53ohiWCST/pgk4XCtNUvLdKCCPSN2U8AmsWiCwOLAXFw+HVtiw++flrBBGp5ApuqNNCgxO25UIYLA==}
+    deprecated: This is a stub types definition. eslint-plugin-security provides its own type definitions, so you do not need this installed.
 
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
@@ -1900,14 +1898,9 @@ snapshots:
 
   '@types/deep-eql@4.0.2': {}
 
-  '@types/eslint-plugin-security@3.0.1':
+  '@types/eslint-plugin-security@4.2.1':
     dependencies:
-      '@types/eslint': 9.6.1
-
-  '@types/eslint@9.6.1':
-    dependencies:
-      '@types/estree': 1.0.11
-      '@types/json-schema': 7.0.15
+      eslint-plugin-security: 4.2.1
 
   '@types/estree@1.0.11': {}
 
